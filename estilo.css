@@ -1,0 +1,468 @@
+/* Identidad de ABS_SH4DE Studio: negro, amarillo, bordes rectos. Sin degradados, sombras, animaciones ni recursos externos. */
+:root {
+  --fondo: #000;
+  --superficie: #141414;
+  --borde: #303030;
+  --borde-fuerte: #6f6f6f;
+  --texto: #f5f5f5;
+  --suave: #b8b8b8;
+  --acento: #ffd700;
+  --sobre-acento: #000;
+  --titulos: Bahnschrift, "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", system-ui, sans-serif;
+  --margen: clamp(1.25rem, 4vw, 2.5rem);
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.65;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--titulos);
+  font-stretch: condensed;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1.02;
+}
+h2 {
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+}
+h3 {
+  font-size: 1.375rem;
+}
+p {
+  margin: 0.75rem 0 0;
+}
+a {
+  color: var(--acento);
+  text-underline-offset: 3px;
+}
+a:focus-visible {
+  outline: 3px solid var(--acento);
+  outline-offset: 3px;
+}
+code {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 0.9em;
+  overflow-wrap: anywhere;
+}
+.ancho {
+  width: 100%;
+  max-width: 76rem;
+  margin: 0 auto;
+  padding-inline: var(--margen);
+}
+.icono {
+  flex: none;
+  color: var(--acento);
+}
+.salto {
+  position: absolute;
+  left: -999px;
+}
+.salto:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 10;
+  background: var(--acento);
+  color: var(--sobre-acento);
+  padding: 0.5rem 0.75rem;
+}
+
+/* Cabecera y pie: iguales en las tres páginas */
+.cabecera {
+  border-bottom: 1px solid var(--borde);
+}
+.cabecera .ancho,
+.pie .ancho {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+}
+.cabecera .ancho {
+  padding-block: 0.875rem;
+}
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--texto);
+  font-weight: 700;
+  text-decoration: none;
+}
+.sigla {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  background: var(--acento);
+  color: var(--sobre-acento);
+  font-weight: 800;
+}
+.cabecera nav,
+.pie nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.75rem;
+}
+.cabecera nav a,
+.pie nav a {
+  color: var(--texto);
+  text-decoration: none;
+  padding-block: 0.4rem;
+  border-bottom: 2px solid transparent;
+}
+.cabecera nav a:hover,
+.cabecera nav a[aria-current="page"],
+.pie nav a:hover {
+  border-bottom-color: var(--acento);
+}
+.pie {
+  border-top: 1px solid var(--borde);
+  padding-block: 2.5rem;
+  color: var(--suave);
+  font-size: 0.95rem;
+}
+
+/* Portada */
+.hero {
+  padding-block: clamp(3rem, 7vw, 6rem);
+}
+.hero .ancho {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4.5rem);
+}
+.entrada {
+  font-size: clamp(1.125rem, 1.6vw, 1.3rem);
+  max-width: 34rem;
+  margin-top: 1.5rem;
+}
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+.boton {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: 0.5rem 1.25rem;
+  border: 2px solid var(--acento);
+  background: var(--acento);
+  color: var(--sobre-acento);
+  font-weight: 700;
+  text-decoration: none;
+}
+.boton:hover {
+  background: #ffe14d;
+}
+.boton.secundario {
+  background: transparent;
+  border-color: var(--borde-fuerte);
+  color: var(--texto);
+}
+.boton.secundario:hover {
+  border-color: var(--acento);
+}
+.aclaracion {
+  color: var(--suave);
+  font-size: 0.95rem;
+  max-width: 34rem;
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--borde);
+}
+.mes {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-auto-rows: clamp(2.25rem, 5.2vw, 4rem);
+  gap: 0.4rem;
+  padding: 0.6rem;
+  border: 3px solid var(--texto);
+}
+.vineta {
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--borde-fuerte);
+}
+.ancho2 {
+  grid-column: span 2;
+}
+.ancho3 {
+  grid-column: span 3;
+}
+.alto {
+  grid-row: span 2;
+}
+.lleno {
+  background: var(--acento);
+  border-color: var(--acento);
+}
+.lleno .icono {
+  color: var(--sobre-acento);
+}
+.hito {
+  border-color: var(--acento);
+}
+
+/* Secciones */
+.bloque {
+  padding-block: clamp(3rem, 6vw, 5rem);
+  border-top: 1px solid var(--borde);
+}
+.banda {
+  background: var(--superficie);
+}
+.trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+.tarjeta {
+  border: 1px solid var(--borde);
+  border-top: 4px solid var(--acento);
+  background: var(--superficie);
+  padding: 1.75rem;
+}
+.tarjeta h3 {
+  margin-top: 1.25rem;
+}
+.tarjeta p,
+.garantia p {
+  color: var(--suave);
+}
+.introduccion {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 1rem 3rem;
+  align-items: start;
+}
+.introduccion p {
+  margin: 0;
+}
+/* Las dos tarjetas comparten filas (subgrid): encabezados, filas y separadores coinciden. */
+.estado {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.25rem;
+  margin-top: 2rem;
+}
+.columna {
+  display: grid;
+  grid-row: span 4;
+  grid-template-rows: subgrid;
+  border: 1px solid var(--borde);
+  background: var(--fondo);
+  padding: 1.5rem 1.75rem;
+}
+.columna.hoy {
+  border-color: var(--acento);
+}
+.columna h3 {
+  padding-bottom: 1rem;
+}
+.lista {
+  display: grid;
+  grid-row: span 3;
+  grid-template-rows: subgrid;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.lista li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding-block: 0.6rem;
+}
+.lista li + li {
+  border-top: 1px solid var(--borde);
+}
+.lista .icono {
+  margin-top: 0.2rem;
+}
+.nota {
+  max-width: 48rem;
+  margin-top: 1rem;
+  color: var(--suave);
+  font-size: 0.95rem;
+}
+.garantias {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 2rem;
+  border: 1px solid var(--borde);
+  gap: 1px;
+  background: var(--borde);
+}
+.garantia {
+  background: var(--fondo);
+  padding: 1.5rem;
+}
+.garantia h3 {
+  margin-top: 1rem;
+  font-size: 1.25rem;
+}
+.declaracion {
+  max-width: 48rem;
+  margin-top: 2rem;
+}
+.par {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem;
+}
+.par p {
+  color: var(--suave);
+}
+.par .correo {
+  color: var(--texto);
+  font-weight: 700;
+}
+
+/* Privacidad y condiciones: lectura */
+.titular {
+  padding-block: clamp(2.5rem, 5vw, 4rem);
+  background: var(--superficie);
+  border-bottom: 1px solid var(--borde);
+}
+.titular h1 {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+}
+.titular p {
+  max-width: 44rem;
+}
+.fecha {
+  color: var(--suave);
+  font-size: 0.95rem;
+}
+.documento {
+  display: grid;
+  grid-template-columns: 16rem minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(2rem, 5vw, 5rem);
+  padding-block: 3rem 4rem;
+}
+.indice {
+  position: sticky;
+  top: 1.5rem;
+  font-size: 0.95rem;
+}
+.indice h2 {
+  font-size: 1.25rem;
+}
+.indice ul {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+}
+.indice a {
+  display: block;
+  padding: 0.4rem 0 0.4rem 0.875rem;
+  border-left: 2px solid var(--borde);
+  color: var(--suave);
+  text-decoration: none;
+}
+.indice a:hover,
+.indice a:focus-visible {
+  border-left-color: var(--acento);
+  color: var(--texto);
+}
+.texto {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+.texto > p,
+.texto > ul {
+  max-width: 44rem;
+}
+.texto h2 {
+  font-size: 1.75rem;
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--borde);
+  scroll-margin-top: 1rem;
+}
+.texto h2:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+.texto > ul {
+  padding-left: 1.25rem;
+}
+.texto > ul li {
+  margin-top: 0.6rem;
+}
+.texto li::marker {
+  color: var(--acento);
+}
+.texto .estado {
+  margin-top: 1.25rem;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.texto .columna {
+  padding: 1.25rem;
+}
+
+@media (max-width: 62rem) {
+  .hero .ancho,
+  .introduccion {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .mes {
+    width: 100%;
+    max-width: 32rem;
+  }
+  .garantias {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .documento {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .indice {
+    position: static;
+    border: 1px solid var(--borde);
+    padding: 1.25rem;
+  }
+}
+@media (max-width: 46rem) {
+  .trio,
+  .estado,
+  .garantias,
+  .par {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .estado {
+    row-gap: 1.25rem;
+  }
+  .columna,
+  .lista {
+    display: block;
+  }
+  .acciones .boton {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+}
