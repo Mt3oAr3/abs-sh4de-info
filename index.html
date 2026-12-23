@@ -63,19 +63,19 @@
         <div class="ancho">
           <div class="introduccion">
             <h2>Integración con Google Calendar</h2>
-            <p>La planificación podrá verse desde el teléfono en un calendario separado. La aplicación pide un único permiso, <code>https://www.googleapis.com/auth/calendar.app.created</code>, que permite crear calendarios secundarios y gestionar los eventos de <em>esos</em> calendarios. No da acceso a tu calendario principal ni a otros calendarios.</p>
+            <p>La planificación puede verse desde el teléfono en un calendario separado. La aplicación pide un único permiso, <code>https://www.googleapis.com/auth/calendar.app.created</code>, que permite crear calendarios secundarios y gestionar los eventos de <em>esos</em> calendarios. No da acceso a tu calendario principal ni a otros calendarios.</p>
           </div>
           <div class="estado">
             <div class="columna hoy">
-              <h3>Disponible hoy</h3>
+              <h3>Comprobado con Google real</h3>
               <ul class="lista"><li><svg class="icono" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Autorizar la aplicación con la cuenta de Google de su creador.</span></li><li><svg class="icono" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Comprobar que el permiso sigue vigente.</span></li><li><svg class="icono" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Desconectar y revocar el permiso cuando quiera.</span></li></ul>
             </div>
             <div class="columna">
-              <h3>En desarrollo</h3>
-              <ul class="lista"><li><svg class="icono" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0"/><path d="M12 7v5l3 2"/></svg><span>Crear en Google Calendar un calendario propio, «ABS_SH4DE Studio».</span></li><li><svg class="icono" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0"/><path d="M12 7v5l3 2"/></svg><span>Llevar a él las fechas confirmadas y, si se activa, los hitos de producción.</span></li><li><svg class="icono" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0"/><path d="M12 7v5l3 2"/></svg><span>Tratar los cambios hechos desde el teléfono como propuestas que el creador aprueba o rechaza.</span></li></ul>
+              <h3>Implementado y probado con un Google simulado</h3>
+              <ul class="lista"><li><svg class="icono" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0"/><path d="M12 7v5l3 2"/></svg><span>Crear y reutilizar un calendario propio, «ABS_SH4DE Studio».</span></li><li><svg class="icono" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0"/><path d="M12 7v5l3 2"/></svg><span>Enviar las fechas confirmadas y, si se activa, los hitos; actualizarlas, retirarlas y restaurarlas sin duplicados.</span></li><li><svg class="icono" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0"/><path d="M12 7v5l3 2"/></svg><span>Detectar los cambios hechos en Google y convertirlos en propuestas que el creador acepta o rechaza.</span></li></ul>
             </div>
           </div>
-          <p class="nota">Lo de «Disponible hoy» ya está implementado y la conexión se ha comprobado con Google real: autorizar, verificar y desconectar. Lo de «En desarrollo» está planificado y puede cambiar.</p>
+          <p class="nota">La conexión (autorizar, verificar y desconectar) se ha comprobado con los servidores reales de Google. La sincronización y las propuestas están implementadas y probadas solo con un simulador: falta validarlas con Google real antes de usarlas a diario.</p>
         </div>
       </section>
 
@@ -117,7 +117,7 @@
           </div>
           <div lang="en">
             <h2>English summary</h2>
-            <p>ABS_SH4DE Studio is a private, single-user, local editorial planning tool. It runs on its owner's computer and has no public users, no backend and no database outside that computer. It asks Google for one scope only, <code>calendar.app.created</code>, to create and manage a dedicated calendar named “ABS_SH4DE Studio”. The Google connection (authorize, check and disconnect) is implemented and has been verified against Google’s real servers. Calendar creation and event sync are planned. See the <a href="privacidad.html">privacy policy</a> (Spanish, with an English summary).</p>
+            <p>ABS_SH4DE Studio is a private, single-user, local editorial planning tool. It runs on its owner's computer and has no public users, no backend and no database outside that computer. It asks Google for one scope only, <code>calendar.app.created</code>, to create and manage a dedicated calendar named “ABS_SH4DE Studio”. The Google connection (authorize, check and disconnect) has been verified against Google’s real servers. Calendar creation, event sync and change proposals are implemented and tested only against a simulated Google; validation against the real service is pending. See the <a href="privacidad.html">privacy policy</a> (Spanish, with an English summary).</p>
           </div>
         </div>
       </section>
